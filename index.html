@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FYNELVY.sh · Portfolio de Fynelvy Shaleme</title>
+  <meta name="claude:search" content="Portfolio one-page d'une étudiante en informatique au style gaming aux couleurs crème, rose poudré, bordeaux et cuivre : cartes de compétences numérotées avec barres de niveau, carrousel de formations filtrable, frise de parcours, section campus animée au défilement et formulaire de contact.">
+
+  <!-- SEO -->
+  <meta name="description" content="Portfolio de Fynelvy Shaleme Moulounda Mboussi, étudiante en 2e année d'informatique à l'Université CFI-CIRAS, qui souhaite poursuivre ses études supérieures en informatique en France, avec un intérêt particulier pour les bases de données.">
+  <meta name="author" content="Fynelvy Shaleme Moulounda Mboussi">
+  <meta name="robots" content="index, follow">
+  <!-- Après la mise en ligne, vous pouvez ajouter : <link rel="canonical" href="ADRESSE-DU-SITE"> -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="FYNELVY.sh · Étudiante en informatique">
+  <meta property="og:description" content="Étudiante en informatique (CFI-CIRAS), je prépare la poursuite de mes études supérieures en France, avec un intérêt marqué pour les bases de données.">
+  <meta property="og:image" content="assets/photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#4A1421">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234A1421'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='30' fill='%23E8C4AE'%3EF_%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts : titres géométriques, texte lisible, étiquettes « terminal » -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- Sprite d'icônes au trait (SVG inline, aucune requête externe) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V5.5M4.5 12v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V12"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5M15 14.6c2.6-.3 4.9 1 5.5 4.4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="m9 13.8-1.5 7.2L12 18.6l4.5 2.4L15 13.8"/><path d="m10 9 1.4 1.4L14.2 7.6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.1M12 17v-6.5M12 13.5c0-1.8 1.2-3 2.7-3S17 11.5 17 13.3V17"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.4a3 3 0 0 0-.8-2.3c2.8-.3 5.8-1.4 5.8-6.2a4.8 4.8 0 0 0-1.3-3.3 4.5 4.5 0 0 0-.1-3.3s-1-.3-3.4 1.3a11.7 11.7 0 0 0-6.2 0C6.6 2.2 5.6 2.5 5.6 2.5a4.5 4.5 0 0 0-.1 3.3 4.8 4.8 0 0 0-1.3 3.3c0 4.8 3 5.9 5.8 6.2a3 3 0 0 0-.8 2.3V21"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5z"/><path d="M6.5 11v4.8c1.6 1.5 3.4 2.2 5.5 2.2s3.9-.7 5.5-2.2V11M21.5 9v5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></symbol>
+  </svg>
+
+  <!-- ============ BARRE DE NAVIGATION ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#accueil" class="brand" aria-label="FYNELVY.sh, retour à l'accueil">FYNELVY<span>.sh</span></a>
+
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#accueil">Accueil</a></li>
+          <li><a class="nav__link" href="#competences">Compétences</a></li>
+          <li><a class="nav__link" href="#formations">Formations</a></li>
+          <li><a class="nav__link" href="#parcours">Parcours</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <p class="status"><span class="status__dot" aria-hidden="true"></span>En ligne · 2026-2027</p>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ ACCUEIL ============ -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="tag">Joueuse 01 // Étudiante en informatique</p>
+
+        <h1 class="hero__title" id="hero-title">
+          Bonjour, je suis
+          <span class="hero__name" data-text="Fynelvy Shaleme">Fynelvy Shaleme</span>
+          <span class="hero__last">Moulounda Mboussi</span>
+        </h1>
+
+        <p class="hero__role">&gt; <span class="typewriter" id="typewriter" data-words='["Étudiante en informatique","Intérêt : les bases de données","Objectif : études supérieures en France"]'>Étudiante en informatique</span></p>
+
+        <p class="student-info">
+          <span>2e année d'informatique</span>
+          <span class="sep" aria-hidden="true">|</span>
+          <span>Université CFI-CIRAS</span>
+        </p>
+
+        <p class="hero__desc">
+          Étudiante en deuxième année d'informatique, je souhaite poursuivre mes études supérieures en informatique
+          en France afin de développer mes compétences techniques et de construire mon projet professionnel dans les
+          technologies de l'information.
+        </p>
+        <p class="hero__desc">
+          Sérieuse, motivée et désireuse de progresser, je veux acquérir une formation solide, en particulier dans
+          les <strong>bases de données</strong>.
+        </p>
+
+        <div class="buttons">
+          <a href="#formations" class="btn btn--primary"><span>Voir mes formations</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="assets/cv.pdf" class="btn btn--secondary" download="CV-Fynelvy-Shaleme-Moulounda-Mboussi.pdf">
+            <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>Télécharger mon CV
+          </a>
+          <a href="#contact" class="btn btn--ghost">Me contacter</a>
+        </div>
+      </div>
+
+      <div class="hero__media">
+        <div class="frame">
+          <span class="frame__corner frame__corner--tl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--tr" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--bl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--br" aria-hidden="true"></span>
+          <!-- Photo issue du CV : remplacer assets/photo.jpg pour changer de photo -->
+          <img src="assets/photo.jpg" alt="Portrait de Fynelvy Shaleme Moulounda Mboussi, souriante" width="430" height="510" fetchpriority="high" decoding="async">
+          <span class="frame__scan" aria-hidden="true"></span>
+        </div>
+        <p class="frame__label">Profil joueuse // Niveau 2</p>
+        <p class="frame__status"><span class="status__dot" aria-hidden="true"></span>Prochaine quête : études en France</p>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="section skills" id="competences" aria-labelledby="skills-title">
+      <header class="section-head reveal">
+        <p class="tag">Évolution du personnage // Arbre de compétences</p>
+        <h2 class="section-title" id="skills-title">Mes <span>compétences</span></h2>
+        <p class="section-desc">Les domaines dans lesquels je construis mes connaissances, du code aux savoir-être. Les jauges reflètent mon niveau actuel, tel qu'il figure sur mon CV.</p>
+      </header>
+
+      <ul class="skill-grid">
+        <li class="skill-card reveal" style="--lvl:35%">
+          <span class="skill-card__num" aria-hidden="true">01</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-code"/></svg>
+          <h3>Programmation C++</h3>
+          <p>Premières notions de programmation en C++, pour poser les bases de la logique et de l'algorithmique.</p>
+          <div class="bar" role="img" aria-label="Niveau : notions"><span></span></div>
+          <p class="skill-card__meta"><span>Programmation</span><span>Notions</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:35%">
+          <span class="skill-card__num" aria-hidden="true">02</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-db"/></svg>
+          <h3>Bases de données</h3>
+          <p>Notions en bases de données, le domaine que je souhaite approfondir pendant mes études en France.</p>
+          <div class="bar" role="img" aria-label="Niveau : notions"><span></span></div>
+          <p class="skill-card__meta"><span>Données</span><span>Notions</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:70%">
+          <span class="skill-card__num" aria-hidden="true">03</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-doc"/></svg>
+          <h3>Bureautique</h3>
+          <p>Utilisation de Microsoft Word, Excel et PowerPoint, renforcée par six mois de formation chez Wakanda.</p>
+          <div class="bar" role="img" aria-label="Niveau : utilisation courante"><span></span></div>
+          <p class="skill-card__meta"><span>Outils</span><span>Utilisation courante</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:50%">
+          <span class="skill-card__num" aria-hidden="true">04</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-chip"/></svg>
+          <h3>Fondamentaux IT</h3>
+          <p>Certificat Cisco Networking Academy IT Essentials (ITE 7), obtenu en juillet 2026.</p>
+          <div class="bar" role="img" aria-label="Niveau : certifiée"><span></span></div>
+          <p class="skill-card__meta"><span>Informatique</span><span>Certifiée</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:92%">
+          <span class="skill-card__num" aria-hidden="true">05</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-chat"/></svg>
+          <h3>Français</h3>
+          <p>Langue maîtrisée à l'écrit comme à l'oral, un atout pour étudier en France.</p>
+          <div class="bar" role="img" aria-label="Niveau : courant"><span></span></div>
+          <p class="skill-card__meta"><span>Langues</span><span>Courant</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:55%">
+          <span class="skill-card__num" aria-hidden="true">06</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-lang"/></svg>
+          <h3>Anglais</h3>
+          <p>Niveau intermédiaire, consolidé par six mois de formation chez Wakanda en 2024.</p>
+          <div class="bar" role="img" aria-label="Niveau : intermédiaire"><span></span></div>
+          <p class="skill-card__meta"><span>Langues</span><span>Intermédiaire</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:80%">
+          <span class="skill-card__num" aria-hidden="true">07</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-team"/></svg>
+          <h3>Esprit d'équipe</h3>
+          <p>À l'aise pour collaborer, partager le travail et avancer ensemble vers un objectif commun.</p>
+          <div class="bar" role="img" aria-label="Point fort"><span></span></div>
+          <p class="skill-card__meta"><span>Savoir-être</span><span>Point fort</span></p>
+        </li>
+        <li class="skill-card reveal" style="--lvl:80%">
+          <span class="skill-card__num" aria-hidden="true">08</span>
+          <svg class="skill-card__icon" aria-hidden="true"><use href="#i-bolt"/></svg>
+          <h3>Rapide adaptation</h3>
+          <p>Sérieuse et motivée, je m'intègre rapidement dans un nouvel environnement professionnel.</p>
+          <div class="bar" role="img" aria-label="Point fort"><span></span></div>
+          <p class="skill-card__meta"><span>Savoir-être</span><span>Point fort</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ FORMATIONS (carrousel) ============ -->
+    <section class="section works" id="formations" aria-labelledby="works-title">
+      <header class="section-head reveal">
+        <p class="tag">Succès débloqués // Formations &amp; certifications</p>
+        <h2 class="section-title" id="works-title">Mes <span>formations</span></h2>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filtrer les formations par catégorie">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tout</button>
+        <button type="button" class="filter" data-filter="certification" aria-pressed="false">Certification</button>
+        <button type="button" class="filter" data-filter="informatique" aria-pressed="false">Informatique</button>
+        <button type="button" class="filter" data-filter="langues" aria-pressed="false">Langues</button>
+      </div>
+      <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
+
+      <div class="carousel" id="carousel" role="region" aria-roledescription="carrousel" aria-label="Formations et certifications">
+        <button type="button" class="carousel__btn carousel__btn--prev" id="car-prev" aria-label="Formation précédente">
+          <svg aria-hidden="true"><use href="#i-up"/></svg>
+        </button>
+        <ul class="cards" id="cards" tabindex="0" aria-label="Liste des formations, utilisez les flèches gauche et droite pour défiler">
+          <li class="card reveal" data-category="certification informatique">
+            <div class="card__visual"><svg aria-hidden="true"><use href="#i-cert"/></svg><span class="card__code" aria-hidden="true">ITE_07</span></div>
+            <div class="card__body">
+              <p class="card__date">Juillet 2026</p>
+              <h3 class="card__title">Cisco Networking Academy</h3>
+              <p class="card__sub">Certificat IT Essentials (ITE 7), en français</p>
+              <ul class="badges" aria-label="Catégories"><li class="badge">Certification</li><li class="badge">Informatique</li></ul>
+            </div>
+          </li>
+          <li class="card reveal" data-category="informatique">
+            <div class="card__visual"><svg aria-hidden="true"><use href="#i-doc"/></svg><span class="card__code" aria-hidden="true">WORD_EXCEL</span></div>
+            <div class="card__body">
+              <p class="card__date">Mars – septembre 2025</p>
+              <h3 class="card__title">Formation en informatique</h3>
+              <p class="card__sub">Wakanda · Microsoft Word et Microsoft Excel</p>
+              <ul class="badges" aria-label="Catégories"><li class="badge">Informatique</li></ul>
+            </div>
+          </li>
+          <li class="card reveal" data-category="langues">
+            <div class="card__visual"><svg aria-hidden="true"><use href="#i-lang"/></svg><span class="card__code" aria-hidden="true">ENGLISH</span></div>
+            <div class="card__body">
+              <p class="card__date">Mars – septembre 2024</p>
+              <h3 class="card__title">Formation en anglais</h3>
+              <p class="card__sub">Wakanda · niveau intermédiaire atteint</p>
+              <ul class="badges" aria-label="Catégories"><li class="badge">Langues</li></ul>
+            </div>
+          </li>
+        </ul>
+        <button type="button" class="carousel__btn carousel__btn--next" id="car-next" aria-label="Formation suivante">
+          <svg aria-hidden="true"><use href="#i-up"/></svg>
+        </button>
+      </div>
+      <div class="carousel__bar">
+        <div class="carousel__dots" id="car-dots" aria-label="Choisir une formation"></div>
+        <button type="button" class="carousel__play" id="car-play" aria-pressed="false" aria-label="Mettre en pause le défilement automatique">
+          <span class="carousel__play-icon" aria-hidden="true"></span><span class="carousel__play-text">Pause</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ CAMPUS (image de fond animée au défilement) ============ -->
+    <section class="campus" id="campus" aria-labelledby="campus-title">
+      <div class="campus__stage">
+        <div class="campus__bg" aria-hidden="true"></div>
+        <div class="campus__grid" aria-hidden="true"></div>
+        <p class="campus__giant" aria-hidden="true">CFI-CIRAS</p>
+
+        <figure class="campus__frame">
+          <span class="frame__corner frame__corner--tl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--tr" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--bl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--br" aria-hidden="true"></span>
+          <img src="assets/campus.jpg" alt="Bâtiment de l'Université CFI-CIRAS, façade blanche à arcades sur trois étages" width="765" height="1020" loading="lazy" decoding="async">
+          <span class="frame__scan" aria-hidden="true"></span>
+        </figure>
+
+        <div class="campus__text">
+          <p class="tag">Zone actuelle // Campus</p>
+          <h2 class="campus__title" id="campus-title">Université <span>CFI-CIRAS</span></h2>
+          <p class="campus__sub">2026 – 2027 · Deuxième année d'informatique</p>
+          <img class="campus__logo" src="assets/logo-ciras.png" alt="Logo de l'Université CFI-CIRAS" width="184" height="184" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============ -->
+    <section class="section path" id="parcours" aria-labelledby="path-title">
+      <header class="section-head reveal">
+        <p class="tag">Progression // Niveaux franchis</p>
+        <h2 class="section-title" id="path-title">Mon <span>parcours</span></h2>
+      </header>
+
+      <ol class="timeline" id="timeline">
+        <li class="tl tl--now reveal">
+          <span class="tl__dot" aria-hidden="true"><svg><use href="#i-cap"/></svg></span>
+          <p class="tl__date">2026 – 2027 <span class="tl__badge">En cours</span></p>
+          <h3 class="tl__title">2e année d'informatique</h3>
+          <p class="tl__place">Université CFI-CIRAS</p>
+        </li>
+        <li class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <p class="tl__date">2025 – 2026</p>
+          <h3 class="tl__title">1re année d'informatique</h3>
+          <p class="tl__place">Université CFI-CIRAS</p>
+        </li>
+        <li class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <p class="tl__date">2023 – 2024</p>
+          <h3 class="tl__title">Baccalauréat général, série C</h3>
+          <p class="tl__place">Lycée de la Réconciliation · obtenu avec 12,86</p>
+        </li>
+        <li class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <p class="tl__date">2022 – 2023</p>
+          <h3 class="tl__title">Classe de première C</h3>
+          <p class="tl__place">Lycée de la Réconciliation</p>
+        </li>
+        <li class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <p class="tl__date">2021 – 2022</p>
+          <h3 class="tl__title">Classe de seconde C</h3>
+          <p class="tl__place">Lycée de la Réconciliation</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ CENTRES D'INTÉRÊT ============ -->
+    <section class="interests" aria-labelledby="interests-title">
+      <h2 class="visually-hidden" id="interests-title">Centres d'intérêt</h2>
+      <div class="marquee" id="marquee">
+        <ul class="marquee__track">
+          <li>Informatique</li>
+          <li>Handball</li>
+          <li>Lecture</li>
+          <li>Musique</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <header class="section-head reveal">
+        <p class="tag">Prochaine mission // Échanger</p>
+        <h2 class="section-title contact__title" id="contact-title">Une formation, un projet ? <span>Parlons-en.</span></h2>
+        <p class="section-desc">Une question sur mon parcours, une opportunité d'études ou d'échange : écrivez-moi, je vous répondrai avec plaisir.</p>
+      </header>
+
+      <div class="contact__grid">
+        <ul class="contact__list reveal">
+          <li>
+            <span class="ci"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <span><span class="ci__label">Email</span><a href="mailto:fynelvy.shaleme@gmail.com">fynelvy.shaleme@gmail.com</a></span>
+          </li>
+          <li>
+            <span class="ci"><svg aria-hidden="true"><use href="#i-down"/></svg></span>
+            <span><span class="ci__label">CV</span><a href="assets/cv.pdf" download="CV-Fynelvy-Shaleme-Moulounda-Mboussi.pdf">Télécharger mon CV (PDF)</a></span>
+          </li>
+          <!-- Pour ajouter LinkedIn ou GitHub, copiez ce modèle et remplacez l'adresse :
+          <li>
+            <span class="ci"><svg aria-hidden="true"><use href="#i-in"/></svg></span>
+            <span><span class="ci__label">LinkedIn</span><a href="https://www.linkedin.com/in/VOTRE-PROFIL">linkedin.com/in/VOTRE-PROFIL</a></span>
+          </li>
+          (icône GitHub : #i-gh)
+          -->
+        </ul>
+
+        <form class="form reveal" id="contact-form" novalidate aria-describedby="form-note">
+          <p class="form__note" id="form-note">Tous les champs sont obligatoires.</p>
+          <div class="field">
+            <label for="name">Nom</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+            <p class="field__error" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="field__error" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="field field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+            <p class="field__error" id="message-error" aria-live="polite"></p>
+          </div>
+          <div class="form__foot field--full">
+            <button type="submit" class="btn btn--primary"><span>Envoyer le message</span><span class="arrow" aria-hidden="true">↗</span></button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <a href="#accueil" class="brand">FYNELVY<span>.sh</span></a>
+    <p class="footer__motto">Sérieux. Motivation. Adaptation.</p>
+    <nav class="footer__links" aria-label="Liens de pied de page">
+      <a href="#accueil">Accueil</a>
+      <a href="#competences">Compétences</a>
+      <a href="#formations">Formations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer__copy">© <span id="year">2026</span> Fynelvy Shaleme Moulounda Mboussi · Tous droits réservés</p>
+  </footer>
+
+  <a href="#accueil" class="to-top" id="to-top" aria-label="Retour en haut de la page">
+    <svg aria-hidden="true"><use href="#i-up"/></svg>
+  </a>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
